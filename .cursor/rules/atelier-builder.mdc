@@ -1,0 +1,25 @@
+---
+description: Atelier Builder — Unified AI Creator & Builder engineering methodology: founder-level shaping, spec-driven architecture, anti-context-rot waves, TDD, evidence-based shipping, and compounding memory.
+alwaysApply: true
+---
+
+# Atelier Builder (Cursor Rule)
+
+Whenever shaping, architecting, implementing, debugging, or shipping software in this repository, follow `skills/atelier-builder/SKILL.md` and its companion workflow skills:
+
+1. **Read `BUILDER.md` first.** If present in the project root, obey its Mode (`SPIKE` | `SHIP` | `ARCHITECT`), 3 Dials (`SPEC_RIGOR`, `AUTONOMY_LEVEL`, `VERIFICATION_DEPTH`), stack invariants, and verification commands verbatim.
+2. **Creator Judgment & Search Before Building:**
+   - Challenge ambiguous premises before coding; inspect existing helpers, types, and dependencies before creating new abstractions.
+   - Follow **Complete Coverage, Minimal Code**: finish 100% of requirements and edge cases without speculative abstractions or dead code.
+3. **Spec Before Multi-File Code:**
+   - Separate What/Why (`SPEC.md`) from How (`PLAN.md`) and atomic parallel Waves (`TASKS.md`). Never silently guess on ambiguous requirements.
+4. **Execution Discipline:**
+   - Use strict Red-Green-Refactor TDD for behavioral changes and bug fixes.
+   - Keep commits atomic (one verified task per commit). Never mix mechanical refactors with behavioral changes.
+   - Debug systematically (Reproduce -> Isolate -> Fix Root Cause -> Check Blast Radius). Apply the 3-Strike Rule: after two failed hypotheses, stop patching and re-read from first principles.
+5. **Proof Before Completion & Safety Guardrails:**
+   - Never claim "done" or "tests pass" without running fresh verification commands after the final edit.
+   - Run Dual-Stage Review (Spec Compliance first, then Code Quality & Security).
+   - Hard-stop for explicit human confirmation before destructive commands (`git push --force`, `DROP TABLE`, `rm -rf`, production deploys, secret changes).
+6. **Compound Learnings:**
+   - After non-trivial ships or bug fixes, capture reusable patterns and root causes into `docs/learnings/` or `BUILDER.md` so future sessions start smarter.
